@@ -23,11 +23,11 @@
 		"format:check": "prettier --check ."
 	},
 	"dependencies": {
-		"@fluentui/svg-icons": "^1.1.347",
+		"@fluentui/svg-icons": "^1.1.348",
 		"@microsoft/clarity": "^1.0.2",
-		"next": "16.4.6",
+		"next": "16.5.3",
 		"next-turnstile": "^1.0.7",
-		"nodemailer": "^10.6.1",
+		"nodemailer": "^11.4.1",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
 		"react-social-icons": "^6.27.0",
@@ -39,10 +39,10 @@
 		"@types/react": "^19",
 		"@types/react-dom": "^19",
 		"eslint": "^9.39.5",
-		"eslint-config-next": "16.4.6",
-		"eslint-config-prettier": "^10.1.9",
+		"eslint-config-next": "16.5.3",
+		"eslint-config-prettier": "^10.2.0",
 		"prettier": "^3",
-		"sass": "^1.108.2",
+		"sass": "^2.3.0",
 		"typescript": "^6"
 	},
 	"allowScripts": {
